@@ -2,7 +2,6 @@
 **DATE**: 7/28/2024  
 **TIME**: 1 PM  
 **DURATION**: 1 Hour  
-
 **ATTENDANCE**: Guanqiao Huang, Jiyun Hao, Xuanqiao Zhang  
 
 In week 1, we organized the first meeting to discuss the project initiation, the design of our system and the collaboration.
