@@ -9,7 +9,7 @@ In week 1, we organized the first meeting to discuss the project initiation, the
 
 ### Discussion Points
 - **Person Recognition:** Initially, we planned to distinguish body size and position the camera in the corner of the ceiling. This setup allows the camera to cover all the switches and faucets. However, we realized it might be challenging for the model to recognize individuals with similar body sizes. Therefore, we decided to use face recognition instead.
-- **Computer Vision Techniques:** We considered using TensorFlow Lite or RoboFlow, lightweight models widely used on Raspberry Pi for face detection.
+- **Computer Vision Techniques:** We considered using TensorFlow Lite or RoboFlow, which is light models that widely used on Raspberry Pi for face detection.
 - **Low Power Consumption:** We noted that keeping all cameras and sensors on continuously could lead to electricity waste. Hence, we decided to use Passive Infrared Sensors (PIR) to detect motion. Once motion is detected, the sensors or cameras will activate.
 - **Database Selection:** We identified various databases suitable for a smart home system. Potential choices include MySQL, MongoDB, or PostgreSQL.
 - **User Access:** We plan to use Google Cloud or AWS, allowing users to access their data anytime.
