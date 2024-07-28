@@ -5,7 +5,7 @@
 
 **ATTENDANCE**: Guanqiao Huang, Jiyun Hao, Xuanqiao Zhang  
 
-In week 1, we organized the first meeting to discuss the project initiation and the structure of our system.
+In week 1, we organized the first meeting to discuss the project initiation and the design of our system.
 
 ### Discussion Points
 - **Person Recognition:** Initially, we planned to distinguish body size and position the camera in the corner of the ceiling. This setup allows the camera to cover all the switches and faucets. However, we realized it might be challenging for the model to recognize individuals with similar body sizes. Therefore, we decided to use face recognition instead.
