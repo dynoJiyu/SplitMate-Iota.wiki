@@ -1,7 +1,9 @@
 
 ---
 **DATE**: 7/28/2024 1PM
+
 **Time**: 1 Hour
+
 **Attendence**: Guanqiao Huang, Jiyun Hao, Xuanqiao Zhang
 In week 1, we have organize the first meeting to disscussed how this project start and the structure of our system.
 ### Discussion Point
