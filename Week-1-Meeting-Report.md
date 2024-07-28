@@ -5,6 +5,7 @@
 **Time**: 1 Hour
 
 **Attendence**: Guanqiao Huang, Jiyun Hao, Xuanqiao Zhang
+
 In week 1, we have organize the first meeting to disscussed how this project start and the structure of our system.
 ### Discussion Point
 - **Person recognition:** Initially, we plan to distinguish body size and set the camera in the corner of the ceiling. The benefit is this camera can cover all the Switches, faucets. However, we thought it might be difficult for the model to recognize those people who are in a similiar body size. Thus, we plan to use face recognization.
@@ -14,6 +15,11 @@ In week 1, we have organize the first meeting to disscussed how this project sta
 - **User access:** We plan to use Google Cloud or AWS, allowing users to access their data anytime 
 ### Questions and Chanllenge
 - **Smart Phone Detection:** Based on the project description, we noticed that the sensor needs to recognize the phone appoach, when users bring their phone, these sensor can recognize who they are. It is confused that if we used bluetooth, everytime users need to use light or water, they need to open the app and connect to the sensor. It would be a complex step for them. If we design like this, users might just don't bring their phone and walk, let the camera to recognize them.
+- **Usage Calculation:** We found another question is, if many people are using electricity simultaneously, for example, someone is using a computer in their room, someone has the light on, and someone has the light off, the electricity meter calculates the total consumption for everyone. The specific usage of each person's appliances is unclear, and the power consumption of each computer may vary. So how can we determine the exact electricity usage of each person?
+
+Additionally, if our system detects usage through switches, such as detecting when someone turns on a light switch to start calculating the cost, how should we recognize when someone plugs in an electric kettle to a socket, and how should we calculate the power consumption?
+
+Moreover, if someone turns on the air conditioner for heating, should the cost be distributed among everyone? 
 
 
 ### Division of labor
