@@ -18,7 +18,7 @@ In week 1, we organized the first meeting to discuss the project initiation, the
 - **Usage Calculation:** We encountered another issue: when multiple people are using electricity simultaneously (e.g., someone using a computer in their room, someone with the light on, someone with the light off), the electricity meter calculates total consumption for everyone. The specific usage of each person's appliances remains unclear, and power consumption varies by device. How can we determine each person's exact electricity usage? Furthermore, if our system detects usage through switches (e.g., detecting when someone turns on a light switch to start calculating the cost), how should we recognize when someone plugs in an electric kettle to a socket, and how should we calculate its power consumption? Additionally, if someone turns on the air conditioner for heating but others feel comfortable and do not want to use it, should the cost be shared among everyone? If not, should we add a function to ensure that only the person who turns on the air conditioner is charged for its usage?
 
 ### Division of Labor
-Based on our team members' previous work experience and coursework, we plan the following initial division of labor:
+Based on our team members' previous work experience and coursework, we temporary plan the following initial division of labor:
 - **Xuanqiao Zhang:** Mobile application development
 - **Jiyun Hao:** Raspberry Pi development
 - **Guanqiao Huang:** Database development
