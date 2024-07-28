@@ -23,6 +23,4 @@ Based on our team members' previous work experience and coursework, we plan the 
 - **Xuanqiao Zhang:** Mobile application development
 - **Jiyun Hao:** Raspberry Pi development
 - **Guanqiao Huang:** Database development
-
-We will reassess and adjust roles as the project progresses.
 ---
